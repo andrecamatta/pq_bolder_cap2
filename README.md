@@ -44,6 +44,7 @@ julia parte2/JointDefaultExperiment.jl
 julia parte3/RiskMeasures.jl
 julia parte4/MigrationThresholds.jl
 julia parte4/SimulateMigration.jl
+julia parte5/RiskContributions.jl
 ```
 
 Os scripts em `parte4/SimulateMigration.jl` dependem do `MigrationThresholds.jl` da
