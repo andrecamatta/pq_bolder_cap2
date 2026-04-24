@@ -1,0 +1,10 @@
+*.npz
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+Manifest.toml
+.vscode/
+*.png.meta.json
+# Keep headers PNGs out — sao artefatos de blog, nao codigo
+*_header.png
