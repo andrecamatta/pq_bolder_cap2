@@ -13,7 +13,7 @@ auto-contidos e podem ser executados diretamente (`julia parte1/IndependentDefau
 |-------|--------|------|
 | 1 | De Bernoulli a Merton | Modelo de default independente, mixture vs threshold, decomposição sistêmico + idiossincrático |
 | 2 | A cópula que quebrou Wall Street | Tail dependence, cópula t via *normal-variance mixture* |
-| 3 | VaR ou Expected Shortfall? | Axiomas de coerência, contra-exemplo de subaditividade, calibração FRTB, VaR/ES empírico de ETFs reais (SPY + AGG) |
+| 3 | VaR ou Expected Shortfall? | Axiomas de coerência, contra-exemplo de subaditividade, calibração FRTB, VaR/ES de carteira de crédito (cópula gaussiana vs. t) |
 | 4 | Credit migration | Matriz de transição S&P, thresholds multi-estado, spread duration, LGD Beta |
 | 5 | Euler e risk attribution | Teorema de Euler, contribuições via expectativa condicional, VaR-matched ES |
 
@@ -23,13 +23,12 @@ Os artigos estão publicados em [pilulasdequant.substack.com](https://pilulasdeq
 
 - Julia 1.10 ou superior (testado em 1.12.4).
 - Pacotes: `Distributions`, `StatsBase`. `Random`, `Statistics` e `LinearAlgebra` são stdlib.
-- `parte3/etf_var_es.jl` baixa dados de mercado e requer `YFinance`.
 
 Para instalar os pacotes:
 
 ```julia
 using Pkg
-Pkg.add(["Distributions", "StatsBase", "YFinance"])
+Pkg.add(["Distributions", "StatsBase"])
 ```
 
 ## Como rodar
@@ -43,7 +42,7 @@ julia parte1/OneFactorThreshold.jl
 julia parte2/TCopulaThreshold.jl
 julia parte2/JointDefaultExperiment.jl
 julia parte3/RiskMeasures.jl
-julia parte3/etf_var_es.jl
+julia parte3/credit_portfolio.jl
 julia parte4/MigrationThresholds.jl
 julia parte4/SimulateMigration.jl
 julia parte5/RiskContributions.jl
